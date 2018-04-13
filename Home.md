@@ -1,6 +1,6 @@
 Welcome to the homepage for the Large Scale Genomics Work Stream, part of the [Global Alliance for Genomics and Health](https://www.ga4gh.org). Led by Oliver Hofmann and Thomas Keane this Work Stream creates standardized methods for accessing large-scale genomic data (reads, variants, and expression data) by file-based, API-based, cloud-based, and distributed access.
 
-To understand the role of Work Streams in GA4GH please visit the [GA4GH How We Work] (https://www.ga4gh.org/howwework/) page.
+To understand the role of Work Streams in GA4GH please visit the https://www.ga4gh.org/howwework.
 
 This Work Stream meets at a high level quarterly, mainly focusing on the reporting on the developments of sub-groups to Driver Projects. The [GA4GH strategic roadmap](https://www.ga4gh.org/howwework/strategic-roadmap.html) details the planned standards developments of this Work Stream. Minutes from the meetings are [available here](https://docs.google.com/document/d/1rLpfaPpuG-zfNUS960VW1fkQXHFpJZHAp3VgLyNwrLg/edit?usp=sharing).
 
