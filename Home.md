@@ -16,6 +16,9 @@ This team deals with the development and maintenance of standard file formats fo
 [GitHub home](https://github.com/samtools/hts-specs) - 
 [Meeting Minutes](https://docs.google.com/document/d/1VZspg-j6-9ewf6uRWwBoXqyFpjbBbr22qXpD8_zbIOA/edit?usp=sharing)
 
+There is also a team to look at encrypted versions of these formats.
+[Meeting Minutes](https://docs.google.com/document/d/1cNAgPpE68fjTXbrsNkEQJ_gGsGXmW105quleMP6HaIg/edit#)
+
 ### htsget 
 A standardised non-file based API for securely streaming the above listed file formats
 
