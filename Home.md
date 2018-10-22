@@ -6,7 +6,7 @@ This Work Stream meets at a high level quarterly, mainly focusing on the reporti
 
 ## Task Teams
 
-The work of the Large Scale Genomics Work Stream is mainly done in sub-groups that usually meet every four weeks. All meetings are minuted.
+The work of the Large Scale Genomics Work Stream is mainly done in sub-groups that usually meet every four weeks. All meetings are minuted. Links to these are available for all to view.
 
 ### File Formats
 This team deals with the development and maintenance of standard file formats for the following:
@@ -33,10 +33,10 @@ Developing scalable ways of storing and transmitting expression information rela
 [Meeting Minutes](https://docs.google.com/document/d/1MmkUBvwgHAMkt4SZ7gOSVkopHv103MybSjD17abY8c4/edit?usp=sharing)
 
 
-### Reference Retrieval API
+### refget API
 A framework to retrieve ‘reference sequences’ by a unique checksum, allowing users to retrieve such reference sequences without ambiguity from different databases and servers.
 
-GitHub home: TBD - 
+[GitHub home] (https://github.com/samtools/hts-specs) - 
 [Meeting Minutes](https://docs.google.com/document/d/1B14YzZsvXtjE8TlDmEJm2tS7I8fstSZsxYsTCpIVY34/edit?usp=sharing)
 
 
