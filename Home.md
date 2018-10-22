@@ -36,7 +36,7 @@ Developing scalable ways of storing and transmitting expression information rela
 ### refget API
 A framework to retrieve ‘reference sequences’ by a unique checksum, allowing users to retrieve such reference sequences without ambiguity from different databases and servers.
 
-[GitHub home] (https://github.com/samtools/hts-specs) - 
+[GitHub home](https://github.com/samtools/hts-specs) - 
 [Meeting Minutes](https://docs.google.com/document/d/1B14YzZsvXtjE8TlDmEJm2tS7I8fstSZsxYsTCpIVY34/edit?usp=sharing)
 
 
