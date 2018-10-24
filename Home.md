@@ -6,39 +6,50 @@ This Work Stream meets at a high level quarterly, mainly focusing on the reporti
 
 ## Task Teams
 
-The work of the Large Scale Genomics Work Stream is mainly done in sub-groups that usually meet every four weeks. All meetings are minuted. Links to these are available for all to view.
+The work of the Large Scale Genomics Work Stream is mainly done in sub-groups that usually meet every four weeks. Each of these teams have leads. All meetings are minuted. Links to these are available for all to view.
 
 ### File Formats
+Chair: James Bonfield (Sanger), Vice-Chair: Louis Bergelson (Broad)
+
 This team deals with the development and maintenance of standard file formats for the following:
 * standard read formats (BAM/CRAM/SAM)
 * standard variant file formats (VCF/BCF)
-
 [GitHub home](https://github.com/samtools/hts-specs) - 
-[Meeting Minutes](https://docs.google.com/document/d/1VZspg-j6-9ewf6uRWwBoXqyFpjbBbr22qXpD8_zbIOA/edit?usp=sharing)
+[Meeting Minutes](w3id.org/ga4gh/minutes/file-formats)
+
+### Encrypted Container Formats
+Chair: Alexander Senf (EMBL-EBI), Vice-Chair: Rob Davies (Sanger)
 
 There is also a team to look at encrypted versions of these formats.
-[Meeting Minutes](https://docs.google.com/document/d/1cNAgPpE68fjTXbrsNkEQJ_gGsGXmW105quleMP6HaIg/edit#)
+[Meeting Minutes](w3id.org/ga4gh/minutes/encrypted-file-formats)
+
+### Future of VCF 
+Chair: Yossi Farjoun (Broad), Vice-Chair: Cristina Gonzalez (EBI)
+
+This team looks at the longer term roadmap for variant container formats. Minutes are still part of the normal File Formats meeting.
+[Meeting Minutes](w3id.org/ga4gh/minutes/file-formats)
+
 
 ### htsget 
+Chair: Mike Lin (DNAnexus), Vice-Chair: Jerome Kelleher (University of Oxford)
+
 A standardised non-file based API for securely streaming the above listed file formats
 
 [GitHub home](https://github.com/samtools/hts-specs) - 
-[Meeting Minutes](https://docs.google.com/document/d/1LzIo6IBrNWYeZKNUMjPvXRvOGJSuP8KumCrgLrQP2qs/edit?usp=sharing)
-
+[Meeting Minutes](w3id.org/ga4gh/minutes/htsget)
 
 ### RNASeq
+Chair: Sean Upchurch
+
 Developing scalable ways of storing and transmitting expression information related to RNASeq data
 
 [GitHub home](https://github.com/ga4gh-rnaseq) - 
 [Meeting Minutes](https://docs.google.com/document/d/1MmkUBvwgHAMkt4SZ7gOSVkopHv103MybSjD17abY8c4/edit?usp=sharing)
 
-
 ### refget API
+Chair: Andy Yates (EMBL-EBI)
+
 A framework to retrieve ‘reference sequences’ by a unique checksum, allowing users to retrieve such reference sequences without ambiguity from different databases and servers.
 
 [GitHub home](https://github.com/samtools/hts-specs) - 
 [Meeting Minutes](https://docs.google.com/document/d/1B14YzZsvXtjE8TlDmEJm2tS7I8fstSZsxYsTCpIVY34/edit?usp=sharing)
-
-
-
-
