@@ -44,7 +44,7 @@ Chair: Sean Upchurch
 Developing scalable ways of storing and transmitting expression information related to RNASeq data
 
 [GitHub home](https://github.com/ga4gh-rnaseq) - 
-[Meeting Minutes](https://docs.google.com/document/d/1MmkUBvwgHAMkt4SZ7gOSVkopHv103MybSjD17abY8c4/edit?usp=sharing)
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/rnaseq)
 
 ### refget API
 Chair: Andy Yates (EMBL-EBI)
