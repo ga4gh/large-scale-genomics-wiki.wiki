@@ -53,3 +53,8 @@ A framework to retrieve ‘reference sequences’ by a unique checksum, allowing
 
 [GitHub home](https://github.com/samtools/hts-specs) - 
 [Meeting Minutes](https://docs.google.com/document/d/1B14YzZsvXtjE8TlDmEJm2tS7I8fstSZsxYsTCpIVY34/edit?usp=sharing)
+
+Specifications are open to suggestions made via participation at meetings, and PRs and Issues raised using GitHub. For changes to be incorporated a majority decision is required by named Specification Maintainers, who are detailed in Maintainers.md documents in the repositories. 
+
+New Specification Maintainers are proposed by an existing Specification Maintainer and can then be accepted by majority vote of the existing Specification Maintainers, excluding the individual whose position is being replaced. The two Large Scale Genomics Work Stream leads must then approve the individual.
+
