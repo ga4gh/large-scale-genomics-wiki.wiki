@@ -15,19 +15,19 @@ This team deals with the development and maintenance of standard file formats fo
 * standard read formats (BAM/CRAM/SAM)
 * standard variant file formats (VCF/BCF)
 [GitHub home](https://github.com/samtools/hts-specs) - 
-[Meeting Minutes](w3id.org/ga4gh/minutes/file-formats)
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/file-formats)
 
 ### Encrypted Container Formats
 Chair: Alexander Senf (EMBL-EBI), Vice-Chair: Rob Davies (Sanger)
 
 There is also a team to look at encrypted versions of these formats.
-[Meeting Minutes](w3id.org/ga4gh/minutes/encrypted-file-formats)
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/encrypted-file-formats)
 
 ### Future of VCF 
 Chair: Yossi Farjoun (Broad), Vice-Chair: Cristina Gonzalez (EBI)
 
 This team looks at the longer term roadmap for variant container formats. Minutes are still part of the normal File Formats meeting.
-[Meeting Minutes](w3id.org/ga4gh/minutes/file-formats)
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/file-formats)
 
 
 ### htsget 
@@ -36,7 +36,7 @@ Chair: Mike Lin (DNAnexus), Vice-Chair: Jerome Kelleher (University of Oxford)
 A standardised non-file based API for securely streaming the above listed file formats
 
 [GitHub home](https://github.com/samtools/hts-specs) - 
-[Meeting Minutes](w3id.org/ga4gh/minutes/htsget)
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/htsget)
 
 ### RNASeq
 Chair: Sean Upchurch
