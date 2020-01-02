@@ -18,16 +18,16 @@ This team deals with the development and maintenance of standard file formats fo
 [Meeting Minutes](https://w3id.org/ga4gh/minutes/file-formats)
 
 ### Encrypted Container Formats
-Chair: Alexander Senf (EMBL-EBI), Vice-Chair: Rob Davies (Sanger)
+Chair: Alexander Senf, Vice-Chair: Rob Davies (Sanger)
 
 There is also a team to look at encrypted versions of these formats.
 [Meeting Minutes](https://w3id.org/ga4gh/minutes/encrypted-file-formats)
 
 ### Future of VCF 
-Chair: Yossi Farjoun (Broad), Vice-Chair: Cristina Gonzalez (EBI)
+Chair: Yossi Farjoun (Broad), Vice-Chair: Daniel Cameron (Walter+Eliza Hall Institute of Medical Research)
 
-This team looks at the longer term roadmap for variant container formats. Minutes are still part of the normal File Formats meeting.
-[Meeting Minutes](https://w3id.org/ga4gh/minutes/file-formats)
+This team looks at the longer term roadmap for variant container formats. Minutes are still part of the normal File Formats meeting. Some of the discussions here coincide with the File Formats group above, but they do have their own agenda/minuting document available as well.
+[Meeting Minutes](https://w3id.org/ga4gh/minutes/vcf-future)
 
 
 ### htsget 
